@@ -53,16 +53,6 @@ Use at your own risk. Back up your backups.
 
 ---
 
-*Source file header, if you'd like to include the credit in the code too:*
-
-```pascal
-{ vpsbackup - written by Claude (an AI), reviewed by a human with a
-  compiler and no mercy.
-  If it deletes your website, the AI did it. If it works, I did it. }
-```
-
-
-
 ## Requirements
 
 * **Local machine:** `openssh-client` (`ssh` + `scp`)
