@@ -1,5 +1,10 @@
 program vpsbackup;
 
+
+{ vpsbackup - written by Claude (an AI), reviewed by a human with a  compiler and no mercy.
+  If it deletes your website, the AI did it. If it works, I did it. }
+
+
 { VPS Backup - browse a remote folder (default /var/www) over SSH,
   pick folders/files, and scp them to a local timestamped directory.
 
